@@ -1,5 +1,3 @@
-# Ammyy Admin : guide du technicien
-
 Comment se connecter au PC d'un client.
 
 ## 1. Lancer Ammyy

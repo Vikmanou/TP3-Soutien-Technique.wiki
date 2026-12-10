@@ -1,5 +1,3 @@
-# Ammyy Admin : guide du client
-
 ## 1. Télécharger
 
 Téléchargez Ammyy : <https://www.ammyy.com/fr/downloads.html>
