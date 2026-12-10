@@ -1,6 +1,4 @@
-# Guide Client – Ammyy Admin
-
-Pour laisser un technicien prendre le contrôle de votre PC.
+# Ammyy Admin : guide du client
 
 ## 1. Télécharger
 

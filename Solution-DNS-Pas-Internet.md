@@ -1,4 +1,4 @@
-# Pas d'accès Internet – DNS incorrect
+# Pas d'accès Internet : DNS incorrect
 
 Billet : [#1](https://github.com/Vikmanou/TP3-Soutien-Technique/issues/1)
 
@@ -20,11 +20,11 @@ Dans l'Invite de commandes :
 
    ![ipconfig /all](images/p2-02-ipconfig-dns.png)
 
-2. `ping 8.8.8.8` répond. Internet passe.
+2. `ping 8.8.8.8` répond, donc la connexion fonctionne.
 
    ![ping 8.8.8.8](images/p2-03-ping-ip-ok.png)
 
-3. `nslookup google.com` échoue. Les noms ne passent pas : c'est le DNS.
+3. `nslookup google.com` échoue. Les noms ne sont pas résolus, le problème vient donc du DNS.
 
    ![nslookup en échec](images/p2-04-nslookup-echec.png)
 

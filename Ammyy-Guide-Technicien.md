@@ -1,10 +1,10 @@
-# Guide Technicien – Ammyy Admin
+# Ammyy Admin : guide du technicien
 
-Pour se connecter au PC d'un client. Version gratuite : usage non commercial seulement.
+Comment se connecter au PC d'un client. La version gratuite est réservée à un usage non commercial.
 
 ## 1. Lancer Ammyy
 
-Téléchargez `AA_v3.exe` sur <https://www.ammyy.com/fr/downloads.html> et lancez-le. Rien à installer.
+Téléchargez `AA_v3.exe` sur <https://www.ammyy.com/fr/downloads.html> et lancez-le. Il n'y a rien à installer.
 
 ![Fenêtre principale](images/tech-01-fenetre-principale.png)
 
@@ -16,7 +16,7 @@ Demandez au client son ID et son mot de passe Ammyy. Notez l'ID dans le billet. 
 
 ## 3. Pendant la session
 
-La barre du haut donne le transfert de fichiers, le chat vocal et Ctrl+Alt+Suppr. Dites au client ce que vous faites.
+La barre du haut sert au transfert de fichiers, au chat vocal et à Ctrl+Alt+Suppr. Dites au client ce que vous faites avant de le faire.
 
 ![Session en cours](images/tech-04-session.png)
 
