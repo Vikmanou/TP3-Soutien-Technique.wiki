@@ -10,7 +10,7 @@ Le poste est connecté, mais aucun site ne s'ouvre. Le navigateur affiche « Ce 
 
 ## Cause
 
-Quelqu'un a entré à la main un serveur DNS qui ne répond pas. Le DNS sert à traduire un nom comme `google.com` en adresse IP. Sans lui, la connexion marche, mais aucun site n'est trouvé.
+Un serveur DNS invalide a été entré à la main. Sans DNS, les noms de sites ne sont pas trouvés.
 
 ## Diagnostic
 
