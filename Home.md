@@ -1,8 +1,8 @@
-# Base de connaissances – Soutien technique
+# Base de connaissances
 
-**Ammyy Admin (assistance à distance)**
-- [Guide du client](Ammyy-Guide-Client)
-- [Guide du technicien](Ammyy-Guide-Technicien)
+**Ammyy Admin (assistant à distance)**
+- [Guide Client](Ammyy-Guide-Client)
+- [Guide Technicien](Ammyy-Guide-Technicien)
 
 **Solutions**
-- [Pas d'accès Internet – DNS incorrect](Solution-DNS-Pas-Internet) ([Billet #1](../issues/1))
+- [Pas d'accès Internet](Solution-DNS-Pas-Internet) ([Billet #1](../issues/1))
