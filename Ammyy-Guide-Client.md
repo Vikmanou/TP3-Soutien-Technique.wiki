@@ -1,4 +1,4 @@
-# Guide du client – Ammyy Admin
+# Guide Client – Ammyy Admin
 
 Ce guide permet à un technicien de prendre le contrôle de votre ordinateur pour régler votre problème. Il vous faut Windows 10 ou 11 et Internet. Ammyy ne s'installe pas : c'est un seul fichier.
 
