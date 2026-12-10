@@ -2,13 +2,13 @@
 
 ## 1. Télécharger
 
-<https://www.ammyy.com/fr/downloads.html> > **AMMYY Admin (exe)**.
+Téléchargez Ammyy : <https://www.ammyy.com/fr/downloads.html>
 
 ![Téléchargement](images/client-01-telechargement.png)
 
 ## 2. Lancer
 
-Double-cliquez sur `AA_v3.exe`, cliquez **Oui** (éditeur : Ammyy LLC), puis **Accept license agreement and continue**.
+Double cliquez sur `AA_v3.exe` et cliquez sur **Oui**.
 
 ![Autorisation de Windows](images/client-02-smartscreen.png)
 
@@ -20,7 +20,7 @@ Lisez au technicien les numéros sous **Votre ID** et **Password**. Laissez la f
 
 ## 4. Connexion
 
-Quand le technicien est connecté, une fenêtre **Session List** apparaît en bas à droite. Fermez Ammyy à la fin.
+Quand le technicien est connecté, une fenêtre **Session List** apparaît en bas à droite. Fermez Ammyy à la fin de la session.
 
 ![Technicien connecté](images/client-04-accepter.png)
 
@@ -29,4 +29,4 @@ Quand le technicien est connecté, une fenêtre **Session List** apparaît en ba
 ## Sécurité
 
 - Donnez votre ID seulement à un technicien que vous avez appelé.
-- Ne donnez aucun autre mot de passe.
+- Ne donnez aucun autre mot de passe personnel.

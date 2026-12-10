@@ -14,13 +14,13 @@ Un serveur DNS invalide a été entré à la main. Sans DNS, les noms de sites n
 
 ## Diagnostic
 
-Dans l'Invite de commandes :
+Dans le terminal :
 
-1. `ipconfig /all` : la ligne « Serveurs DNS » montre une adresse inhabituelle (ici `10.255.255.1`).
+1. `ipconfig /all` : la ligne « Serveurs DNS » montre une adresse inhabituelle (`10.255.255.1`).
 
    ![ipconfig /all](images/p2-02-ipconfig-dns.png)
 
-2. `ping 8.8.8.8` répond, donc la connexion fonctionne.
+2. `ping 8.8.8.8` répond donc la connexion fonctionne.
 
    ![ping 8.8.8.8](images/p2-03-ping-ip-ok.png)
 
@@ -32,15 +32,6 @@ Dans l'Invite de commandes :
 
 Paramètres > Réseau et Internet > Wi-Fi (ou Ethernet) > Attribution du serveur DNS > **Modifier** > **Automatique (DHCP)** > **Enregistrer**. Ensuite, `ipconfig /flushdns`.
 
-Ou en PowerShell (admin) :
-
-```powershell
-Set-DnsClientServerAddress -InterfaceAlias "Wi-Fi" -ResetServerAddresses
-Clear-DnsClientCache
-```
-
-![Correction en PowerShell](images/p2-05-dns-automatique.png)
-
 ## Vérification
 
 `nslookup google.com` donne une adresse et le site s'ouvre.
@@ -50,4 +41,4 @@ Clear-DnsClientCache
 
 ## Prévention
 
-Laissez le DNS en automatique, à moins que le service informatique demande autre chose.
+Laissez le DNS en automatique.
