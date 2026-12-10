@@ -144,8 +144,6 @@ La fenêtre de la session affiche le bureau du client et une barre d'outils en h
 | La connexion coupe | Pare-feu ou proxy d'entreprise | Vérifiez le pare-feu et configurez le proxy dans **Ammyy → Paramètres → Réseau**. |
 | L'antivirus supprime `AA_v3.exe` | Ammyy est classé comme outil d'administration à distance | Suivez la politique de sécurité de l'organisation. Si c'est permis, ajoutez une exception. |
 
-Plus de cas : [FAQ et dépannage](Ammyy-FAQ-Depannage).
-
 ## Terminologie
 
 - **Opérateur** : le poste du technicien qui initie la connexion.
@@ -159,7 +157,6 @@ Plus de cas : [FAQ et dépannage](Ammyy-FAQ-Depannage).
 
 - Site officiel : <https://www.ammyy.com>
 - [Guide du client](Ammyy-Guide-Client)
-- [FAQ et dépannage](Ammyy-FAQ-Depannage)
 - Billets de soutien : onglet **Issues** du dépôt
 
 ## Journal des modifications

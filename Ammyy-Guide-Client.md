@@ -110,8 +110,6 @@ Ce guide vous explique comment permettre à un technicien du soutien technique d
 | Le technicien dit qu'il ne peut pas se connecter | Vérifiez que la fenêtre d'Ammyy est toujours ouverte et relisez votre ID au technicien. |
 | J'ai cliqué sur « Refuser » par erreur | Demandez au technicien de relancer la connexion, puis cliquez sur **Accepter**. |
 
-Plus de solutions : [FAQ et dépannage](Ammyy-FAQ-Depannage).
-
 ## Terminologie
 
 - **ID** : numéro unique qui identifie votre ordinateur dans Ammyy, comme un numéro de téléphone.
@@ -123,7 +121,6 @@ Plus de solutions : [FAQ et dépannage](Ammyy-FAQ-Depannage).
 
 - Site officiel d'Ammyy Admin : <https://www.ammyy.com>
 - [Guide du technicien](Ammyy-Guide-Technicien)
-- [FAQ et dépannage](Ammyy-FAQ-Depannage)
 
 ## Journal des modifications
 
