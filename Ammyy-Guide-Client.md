@@ -12,21 +12,21 @@ Prenez Ammyy sur ce site ou par un lien de votre technicien, jamais ailleurs.
 
 ## 2. Lancer le programme
 
-Double-cliquez sur `AA_v3.exe`. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur **Informations complémentaires**, puis **Exécuter quand même**. Windows le fait pour tous les outils de contrôle à distance.
+Double-cliquez sur `AA_v3.exe`. Windows demande « Voulez-vous autoriser cette application à apporter des modifications à votre appareil ? ». Vérifiez que l'éditeur est **Ammyy LLC**, puis cliquez sur **Oui**. Si Windows affiche plutôt « Windows a protégé votre ordinateur », cliquez sur **Informations complémentaires**, puis **Exécuter quand même**. Au premier lancement, cliquez sur **Accept license agreement and continue**.
 
-![Avertissement SmartScreen](images/client-02-smartscreen.png)
+![Autorisation de Windows](images/client-02-smartscreen.png)
 
-## 3. Donner votre ID
+## 3. Donner votre ID et votre mot de passe
 
-À gauche de la fenêtre, sous « Votre ID », il y a un numéro. Lisez-le au technicien. Gardez la fenêtre ouverte, sinon il ne pourra pas se connecter.
+À gauche de la fenêtre, sous « Votre ID » et « Password », il y a deux numéros. Lisez-les au technicien. Le mot de passe change à chaque lancement d'Ammyy. Gardez la fenêtre ouverte, sinon il ne pourra pas se connecter.
 
 ![Votre ID](images/client-03-votre-id.png)
 
-## 4. Accepter la connexion
+## 4. La connexion
 
-Une fenêtre de demande apparaît. Cliquez sur **Accepter**. Si vous n'attendiez personne, cliquez sur **Refuser**.
+Quand le technicien est connecté, une fenêtre **Ammyy Admin – Session List** apparaît en bas à droite avec son ID. Si vous n'attendiez personne, fermez Ammyy tout de suite.
 
-![Demande de connexion](images/client-04-accepter.png)
+![Technicien connecté](images/client-04-accepter.png)
 
 ## 5. Pendant et après la session
 
@@ -37,7 +37,7 @@ Ne touchez pas à la souris pendant que le technicien travaille. Vous pouvez tou
 ## Sécurité
 
 - Acceptez seulement un technicien que vous avez vous-même appelé. Quelqu'un qui vous appelle pour demander votre ID est probablement un fraudeur.
-- Ne donnez jamais vos mots de passe. Le technicien n'en a pas besoin.
+- Donnez le mot de passe Ammyy seulement à votre technicien. Ne donnez jamais vos autres mots de passe : il n'en a pas besoin.
 
 ## Problèmes fréquents
 

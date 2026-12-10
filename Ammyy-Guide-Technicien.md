@@ -12,13 +12,13 @@ Certains antivirus signalent Ammyy comme outil d'administration à distance. En 
 
 ## 2. Préparer la session
 
-Envoyez au client le [Guide du client](Ammyy-Guide-Client). Demandez-lui son ID, notez-le dans le billet et expliquez-lui ce que vous allez faire.
+Envoyez au client le [Guide du client](Ammyy-Guide-Client). Demandez-lui son ID et le mot de passe affiché dans Ammyy, notez l'ID dans le billet et expliquez-lui ce que vous allez faire.
 
 ## 3. Se connecter
 
-À droite, entrez l'ID du client dans **ID/IP du client** et cliquez sur **Connecter**. Cochez **Voir seulement** si vous voulez juste observer. Le client doit accepter de son côté.
+À droite, entrez l'ID du client dans **ID/IP du client** et cliquez sur **Connecter**. Cochez **Voir seulement** si vous voulez juste observer. Ammyy demande ensuite le mot de passe du client : entrez-le et cliquez sur **OK**.
 
-![Connexion au client](images/tech-03-connecter.png)
+![Mot de passe du client](images/tech-03-connecter.png)
 
 ## 4. Pendant la session
 
@@ -33,13 +33,13 @@ Faites vérifier le résultat par le client. Fermez la session, demandez-lui de 
 ## À retenir
 
 - Pas de connexion sans l'accord du client.
-- Ne demandez jamais de mot de passe. Laissez le client le taper lui-même.
+- Ne demandez jamais d'autre mot de passe que celui de la session Ammyy. Laissez le client taper lui-même ses mots de passe.
 
 ## Problèmes fréquents
 
 | Problème | Quoi faire |
 |---|---|
 | La connexion échoue | Vérifiez que le client a Ammyy ouvert et relisez l'ID. |
-| Le client ne voit pas la demande | La fenêtre d'Ammyy est cachée derrière une autre. |
+| La fenêtre du mot de passe n'apparaît pas | Elle est cachée derrière une autre fenêtre. |
 | Session lente | Baissez la qualité et les couleurs. |
 | La connexion coupe | Vérifiez le pare-feu ou le proxy. |
